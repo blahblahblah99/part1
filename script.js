@@ -47,6 +47,9 @@ function sequentialSearch(arraySearch, target) {
   return found;
 };
 console.log(sequentialSearch(array, 14));
+console.log(sequentialSearch(array, 99));
+console.log(sequentialSearch(array, 19));
+console.log(sequentialSearch(array, 8));
 
 // Defines the function for binary searching through an array and then returning the index of the specified target
 function binarySearch(searchArray, target) {
@@ -86,3 +89,6 @@ function binarySearch(searchArray, target) {
   return found;
 }
 console.log(binarySearch(array, 25));
+console.log(binarySearch(array, 5));
+console.log(binarySearch(array, 31));
+console.log(binarySearch(array, 30));
